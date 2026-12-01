@@ -18,7 +18,19 @@
       "subject": "Разное",
       "title": "ALgoritm",
       "year": null
+    },
+    {
+      "addedAt": 1796101265,
+      "author": "",
+      "id": "books/Математика/Algebra.pdf",
+      "number": null,
+      "path": "books/Математика/Algebra.pdf",
+      "sha": "26d8b3f655e73a02d4dded61369229f15bb1c572",
+      "size": 10760086,
+      "subject": "Математика",
+      "title": "Algebra",
+      "year": null
     }
   ],
-  "updated_at": "2026-12-01T04:07:37Z"
+  "updated_at": "2026-12-01T05:01:15Z"
 }
