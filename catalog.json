@@ -1,12 +1,24 @@
 {
-  "updated_at": "2026-12-01T08:17:00Z",
   "books": [
     {
+      "external_url": "",
       "id": "geo-basics",
-      "title": "География — базовый курс",
-      "subject": "География",
       "pdf_url": "https://raw.githubusercontent.com/damirakobirov12-commits/aqlplus-catalog/main/pdfs/geo/geography_basics.pdf",
-      "external_url": ""
+      "subject": "География",
+      "title": "География — базовый курс"
+    },
+    {
+      "addedAt": 1796098049,
+      "author": "",
+      "id": "books/Разное/ALgoritm.pdf",
+      "number": null,
+      "path": "books/Разное/ALgoritm.pdf",
+      "sha": "26d8b3f655e73a02d4dded61369229f15bb1c572",
+      "size": 10760086,
+      "subject": "Разное",
+      "title": "ALgoritm",
+      "year": null
     }
-  ]
+  ],
+  "updated_at": "2026-12-01T04:07:37Z"
 }
