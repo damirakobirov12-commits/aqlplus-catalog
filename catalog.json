@@ -1,1 +1,12 @@
-
+{
+  "updated_at": "2026-12-01T08:17:00Z",
+  "books": [
+    {
+      "id": "geo-basics",
+      "title": "География — базовый курс",
+      "subject": "География",
+      "pdf_url": "https://raw.githubusercontent.com/damirakobirov12-commits/aqlplus-catalog/main/pdfs/geo/geography_basics.pdf",
+      "external_url": ""
+    }
+  ]
+}
