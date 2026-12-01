@@ -30,7 +30,19 @@
       "subject": "Математика",
       "title": "Algebra",
       "year": null
+    },
+    {
+      "addedAt": 1796102878,
+      "author": "",
+      "id": "books/Разное/TEST.pdf",
+      "number": null,
+      "path": "books/Разное/TEST.pdf",
+      "sha": "4efcb21d6b5177771338f8ee910cee270b923f25",
+      "size": 5687184,
+      "subject": "Разное",
+      "title": "TEST",
+      "year": null
     }
   ],
-  "updated_at": "2026-12-01T05:01:15Z"
+  "updated_at": "2026-12-01T05:28:05Z"
 }
