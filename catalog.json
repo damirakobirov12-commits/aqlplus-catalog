@@ -20,18 +20,6 @@
       "year": null
     },
     {
-      "addedAt": 1796102878,
-      "author": "",
-      "id": "books/Разное/TEST.pdf",
-      "number": null,
-      "path": "books/Разное/TEST.pdf",
-      "sha": "4efcb21d6b5177771338f8ee910cee270b923f25",
-      "size": 5687184,
-      "subject": "Разное",
-      "title": "TEST",
-      "year": null
-    },
-    {
       "addedAt": 1796199165,
       "author": "",
       "id": "books/Разное/Наклиети Чахони.pdf",
@@ -44,5 +32,5 @@
       "year": null
     }
   ],
-  "updated_at": "2026-12-02T08:13:39Z"
+  "updated_at": "2026-12-02T08:13:47Z"
 }
